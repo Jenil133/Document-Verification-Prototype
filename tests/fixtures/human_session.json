@@ -1,0 +1,56 @@
+{
+  "session_id": "fixture-human-001",
+  "timing": {
+    "session_start": "2024-06-01T12:00:00Z",
+    "doc_capture_start": "2024-06-01T12:00:25Z",
+    "submit_at": "2024-06-01T12:03:10Z",
+    "time_on_page_sec": 190.0,
+    "dwell_times_sec": {"welcome": 12.5, "capture": 95.0, "review": 18.0},
+    "idle_gaps_sec": [4.2, 2.1],
+    "events": [
+      {"event_type": "page_view", "ts": "2024-06-01T12:00:05Z", "target_id": null},
+      {"event_type": "capture_start", "ts": "2024-06-01T12:00:40Z", "target_id": null},
+      {"event_type": "submit", "ts": "2024-06-01T12:03:05Z", "target_id": null}
+    ]
+  },
+  "motion": {
+    "is_mobile": true,
+    "samples": [
+      {"t": 0.0, "x": 0.2, "y": 0.3, "pressure": null},
+      {"t": 0.5, "x": 0.35, "y": 0.42, "pressure": 0.4},
+      {"t": 1.0, "x": 0.55, "y": 0.58, "pressure": 0.45}
+    ],
+    "summary": {
+      "velocity_mean": 0.41,
+      "velocity_std": 0.08,
+      "acceleration_std": 0.02,
+      "jitter": 0.15,
+      "direction_changes": 2,
+      "path_straightness_ratio": 0.72,
+      "sample_count": 3,
+      "points_per_second": 2.0
+    }
+  },
+  "ip": {
+    "ip": "203.0.113.44",
+    "country_code": "US",
+    "region": "CA",
+    "asn": 7018,
+    "is_datacenter": false,
+    "is_proxy_vpn": false
+  },
+  "device": {
+    "user_agent": "Mozilla/5.0 (Linux; Android 14; Mobile) Chrome/120.0.0.0",
+    "os_family": "Android",
+    "os_version": "14",
+    "browser_family": "Chrome",
+    "browser_version": "120.0.0.0",
+    "device_type": "mobile",
+    "screen_width": 412,
+    "screen_height": 915,
+    "timezone_offset_minutes": -420,
+    "languages": ["en-US"],
+    "hardware_concurrency": 8,
+    "touch_support": true
+  }
+}

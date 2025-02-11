@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docv-behavior"
+version = "0.1.0"
+description = "DocV Behavioral Intelligence Prototype — Phase 1 foundation"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi>=0.109.0,<1",
+    "uvicorn[standard]>=0.27.0,<1",
+    "pydantic>=2.5.0,<3",
+    "numpy>=1.26.0,<3",
+    "scikit-learn>=1.4.0,<2",
+    "pandas>=2.1.0,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0,<9",
+    "httpx>=0.26.0,<1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
