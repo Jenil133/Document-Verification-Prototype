@@ -1,4 +1,4 @@
-# DocV Behavioral Intelligence Prototype
+# Document Verification Behavioral Intelligence Prototype
 
 Initial work on this repository began **3 February 2025**.
 
@@ -62,6 +62,3 @@ Outputs `train.jsonl`, `val.jsonl`, `test.jsonl`, matching CSVs with a `payload_
 pytest
 ```
 
-## Privacy
-
-All IPs, user agents, and locations in fixtures and the generator are **synthetic**. Do not log real PII in production.
